@@ -4,7 +4,7 @@ DevOps and Linux. RHCSA and CCNA certified.
 
 I build cloud infrastructure with Terraform and Kubernetes, and small tools for problems that other tools miss.
 
-[Portfolio](https://naveenshamsportfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/naveen-shams)
+[Portfolio](https://naveenshamsportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/contactmohammednaveenshams)
 
 ## Selected work
 
