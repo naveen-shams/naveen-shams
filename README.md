@@ -21,7 +21,7 @@ I build cloud infrastructure with Terraform and Kubernetes, and small tools for 
 
 **[aws-three-tier-terraform](https://github.com/naveen-shams/aws-three-tier-terraform)** · web page, API and database on AWS
 
-- Each layer accepts traffic only from the layer before it.
+- Each layer accepts app traffic only from the layer before it.
 - The database password is never in the code. AWS makes it and keeps it in Secrets Manager.
 - The API is tested against a real PostgreSQL on every push.
 
